@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: hazmat_suite
+Version: 1.0.0
+Summary: A library for Gas Dispersion, Leakage and Energy Flux Modeling
+Author: Your Name
+Requires-Python: >=3.6
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Requires-Dist: scipy
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
